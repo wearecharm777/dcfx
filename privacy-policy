@@ -1,13 +1,14 @@
 Privacy Policy
 App: DigiCamFX Photo Filters
-Effective Date: September 26, 2026
+Last updated: December 11, 2026
 
 DigiCamFX Photo Filters ("the App") respects your privacy. This policy explains what the App collects, why, and the choices you have.
 
 1. Summary
 - Your photos and videos are edited on your device. They are never uploaded to us or anyone else.
 - The App collects anonymous usage analytics through PostHog, an analytics service, so we can see which features are used and whether things like saving and purchasing work.
-- We do not collect your name, email address, contacts, precise location, or advertising identifier.
+- If you send feedback or answer a survey, PostHog receives the answers you submit.
+- The App does not ask for your name or email address in these forms. Please leave personal information out of your comments. We do not collect your contacts, precise location, or advertising identifier.
 - We do not show ads, sell your data, or track you across other companies' apps or websites.
 
 2. Camera, Microphone, and Photo Library
@@ -28,25 +29,30 @@ To understand how the App is used, fix problems, and improve features, the App s
 - Your IP address, which PostHog receives when the App sends data and may use to estimate an approximate location (such as country or city).
 This data is not linked to your name or any account, and we do not use it for advertising. PostHog processes it on our behalf as a service provider, on servers in the United States, and is required to protect it at least as well as this policy describes.
 
-5. Subscriptions and Payments
+5. Feedback and Surveys
+You can send written feedback through Message Us or choose to take an in-app survey. When you submit, PostHog receives your written feedback, selected answers, and any optional comments you include. The submission includes the random installation identifier described above and details such as the survey, the language, and, where applicable, your subscription tier and where the form appeared.
+We use your responses to understand what works, investigate problems, and improve DigiCamFX. You can skip the forms. Some forms offer extra Pro saves as a thank-you for sending feedback.
+
+6. Subscriptions and Payments
 The App offers auto-renewable subscriptions (weekly and yearly). Payments are handled by Apple through the App Store, and we never receive your payment card details. The App checks your purchase status with Apple on your device to unlock Pro features. Apple handles purchase data under its own privacy policy.
 
-6. Sharing
+7. Sharing
 We do not sell or rent your data. We share it only with the service providers described above, or when required by law.
 
-7. Data Retention and Deletion
-Analytics data is kept for up to 12 months and then deleted. Because it is tied to a random identifier rather than to you, we usually cannot tell which data is yours, but you can email us with a deletion request and we will do what we can. Deleting the App removes everything stored on your device and resets the analytics identifier.
+8. Data Retention and Deletion
+Analytics data is kept for up to 12 months and then deleted. To request deletion of analytics or feedback, contact us at the address below. Records are associated with an installation identifier, so we may need details to locate a specific submission. Deleting the App removes everything stored on your device and resets the analytics identifier.
 
-8. Your Choices
+9. Your Choices
 - Camera, microphone, and photo access: iOS Settings > Privacy & Security > Camera, Microphone, or Photos > DigiCamFX
 - Subscriptions: iOS Settings > [your name] > Subscriptions
-- Analytics: deleting the App stops all data collection. You can also email us with any request about your data.
+- Feedback: you can skip feedback forms and surveys.
+- Analytics: deleting the App stops future collection from that installation. You can email us with requests about data already sent.
 
-9. Children's Privacy
+10. Children's Privacy
 The App is not directed to children under 13, and we do not knowingly collect personal information from children.
 
-10. Changes to This Policy
-We may update this policy from time to time. The Effective Date above shows the latest version.
+11. Changes to This Policy
+We may update this policy from time to time. The date above shows when we last updated it.
 
-11. Contact
+12. Contact
 Questions about this policy or your data: charmboi777[at]gmail.com
